@@ -1,0 +1,50 @@
+.custom-grid {
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%,-50%);
+}
+
+.custom-input {
+    display: flex;
+    align-items: center;
+    min-width: 50px;
+    height: 50px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color .3s ease;
+    position: relative;
+    width: 50px;
+    justify-content: center;
+    text-align: center;
+    margin: 5px;
+}
+.custom-input:hover {
+     border-color: blue;
+}
+.custom-input:focus {
+    border-color: blue;
+}
+.first-block {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.clear {
+    text-align: center;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.clear:hover {
+    background-color: #000;
+    color: #fff;
+}
